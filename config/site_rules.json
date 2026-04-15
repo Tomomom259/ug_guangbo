@@ -1,0 +1,94 @@
+{
+  "seed_urls": [
+    "http://www.uycnr.com/",
+    "http://www.uycnr.com/2019ttxw/",
+    "http://www.uycnr.com/clggw/",
+    "http://www.uycnr.com/gjxw/",
+    "http://www.uycnr.com/gnxw/",
+    "http://www.uycnr.com/jdt2019/",
+    "http://www.uycnr.com/jiankang/",
+    "http://www.uycnr.com/lwsj/",
+    "http://www.uycnr.com/lwxj/",
+    "http://www.uycnr.com/shidian/",
+    "http://www.uycnr.com/tyxw/",
+    "http://www.uycnr.com/xddzl/"
+  ],
+  "allowed_domains": [
+    "uycnr.com"
+  ],
+  "force_response_encoding": "utf-8",
+  "min_uyghur_letters": 30,
+  "near_duplicate_hamming_distance": 3,
+  "simhash_band_count": 4,
+  "skip_crawl_url_patterns": [
+    "/search",
+    "/api/",
+    "/comment",
+    "/video",
+    "/audio",
+    "/live",
+    "/2019sjd/",
+    "/2019csy/",
+    "/service/",
+    "^https?://(?:www\\.)?cnr\\.cn/",
+    "^https?://news\\.cnr\\.cn/",
+    "^https?://(?:www\\.)?cctv\\.com/",
+    "^https?://app\\.cctv\\.com/",
+    "^https?://(?:www\\.)?cri\\.cn/",
+    "^https?://(?:www\\.)?radio\\.cn/",
+    "^https?://(?:www\\.)?mongolcnr\\.cn/",
+    "^https?://(?:www\\.)?tibetcnr\\.com/",
+    "^https?://(?:www\\.)?kazakcnr\\.com/",
+    "^https?://(?:www\\.)?krcnr\\.cn/",
+    "^https?://(?:www\\.)?beian\\.gov\\.cn/",
+    "^https?://(?:www\\.)?12377\\.cn/",
+    "^https?://bszs\\.conac\\.cn/",
+    "^https?://cl2\\.webterren\\.com/"
+  ],
+  "allow_article_url_patterns": [
+    "/[A-Za-z0-9_-]+/\\d{6}/t\\d{8}_\\d+\\.html$"
+  ],
+  "deny_article_url_patterns": [
+    "/index(?:_\\d+)?\\.html(?:\\?.*)?$",
+    "/2019sjd/"
+  ],
+  "deny_title_keywords": [],
+  "drop_text_patterns": [
+    "^\\s*Copyright\\b"
+  ],
+  "extraction": {
+    "article_meta_values": [
+      "1"
+    ],
+    "title_selectors": [
+      "div.subject h2::text",
+      "#title_desc h1::text"
+    ],
+    "publish_time_selectors": [
+      "meta[name='publishdate']::attr(content)",
+      "div.source span::text"
+    ],
+    "content_selectors": [
+      "div.articleMain",
+      "div.TRS_Editor"
+    ],
+    "paragraph_selectors": [
+      "p",
+      "li",
+      "blockquote"
+    ],
+    "remove_selectors": [
+      "script",
+      "style",
+      "noscript",
+      "iframe",
+      "form",
+      "div.header",
+      "div.footer",
+      "div.footer2",
+      "div.tag",
+      "div.source",
+      "div#title_desc"
+    ]
+  }
+}
